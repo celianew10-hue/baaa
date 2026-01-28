@@ -1,0 +1,276 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-size: cover;
+    background: linear-gradient(to right, white, skyblue, white);
+}
+#picture{
+    position: absolute;
+    height: 100%;
+    background-image: url(images/bg-slides-2-removebg-preview.png);
+    top: 0;
+    margin-top: 0%;
+    margin-left: -15%;
+    width: 100%;
+    background-size: cover;
+}
+#child{
+    position: absolute;
+    background-color: rgba(31, 30, 30, 0.716);
+    width: 100%;
+    height: 18%;
+    margin-top: 38%;
+    top: 0;
+    left: 0;
+}
+#box{
+    position: absolute;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 8px;
+    height: 68%;
+    width: 20%;
+    margin-top: 1%;
+    margin-left: 19%;
+    border: 1px solid rgb(201, 201, 201);
+
+}
+.security{
+    position: absolute;
+    color: white;
+    font-size: 9Px;
+    margin-left: 30%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#lock{
+    position: absolute;
+    border-radius: 50px;
+    height: 80%;
+    width: 23%;
+    margin-top: 3%;
+    margin-left: 2%;
+}
+.learn{
+    position: absolute;
+    margin-top: 22%;
+    margin-left: 30%;
+    font-size: 9px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#box2{
+    position: absolute;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 8px;
+    height: 68%;
+    width: 20%;
+    margin-top: 1%;
+    margin-left: 41%;
+    border: 1px solid rgb(201, 201, 201);
+}
+#user{
+    position: absolute;
+    color: white;
+    font-size: 8Px;
+    margin-left: 30%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.open{
+    position: absolute;
+    margin-top: 22%;
+    margin-left: 30%;
+    font-size: 9px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#red{
+    position: absolute;
+    border-radius: 50px;
+    height: 80%;
+    width: 23%;
+    margin-top: 3%;
+    margin-left: 2%;
+}
+#box3{
+    position: absolute;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 8px;
+    height: 68%;
+    width: 20%;
+    margin-top: 1%;
+    margin-left: 63%;
+    border: 1px solid rgb(201, 201, 201);
+}
+.contact{
+   position: absolute;
+    color: white;
+    font-size: 9Px;
+    margin-left: 30%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ATM{
+    position: absolute;
+    margin-top: 22%;
+    margin-left: 30%;
+    font-size: 9px;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#care{
+    position: absolute;
+    border-radius: 50px;
+    height: 85%;
+    width: 25%;
+    margin-top: 3%;
+    margin-left: 2%;
+}
+#logo{
+    position: absolute;
+    height: 6%;
+    margin-left: 81%;
+    margin-top: 2%;
+}
+#UBA{
+    position: absolute;
+    height: 45%;
+    width: 17%;
+    background-color: rgb(219, 78, 78);
+    margin-top: 6%;
+    margin-left: 70%;
+    border-radius: 5px;
+}
+.one{
+    position: absolute;
+    margin: 2%;
+    font-weight: 550;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    margin-left: 10%;
+    margin-top: 3%;
+    color: rgb(230, 224, 224);
+}
+#country{
+    position: absolute;
+    margin-left: 4%;
+    margin-top: 15%;
+    background: none;
+    border: none;
+    width: 30%;
+    font-size: 10px;
+    outline: none;
+    color: rgb(224, 214, 214);
+}
+#lang{
+ position: absolute;
+    margin-left: 70%;
+    margin-top: 15%;
+    background: none;
+    border: none;
+    width: 24%;
+    font-size: 10px;
+    outline: none;
+    color: rgb(224, 214, 214);   
+}
+#checkbox{
+    position: absolute;
+    margin-top: 25%;
+    margin-left: 5%;
+}
+.keyboard{
+    position: absolute;
+    margin-top: 26%;
+    margin-left: 12%;
+    font-size: 9px;
+    color: rgb(224, 214, 214);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#users{
+position: absolute;
+background-color: rgba(255, 255, 255, 0);
+width: 85%;
+margin-top: 36%;
+margin-left: 4%;
+border-radius: 5px;
+border: 1px rgb(218, 213, 213) solid;
+}
+#users::placeholder{
+    color:rgb(224, 214, 214); ;
+    font-size: 9px;
+}
+.format{
+    position: absolute;
+    margin-top: 46%;
+    font-size: 8px;
+    margin-left: 5%;
+    color: rgb(224, 214, 214);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#remember{
+    position: absolute;
+    margin-top: 55%;
+    margin-left: 5%;
+}
+.userid{
+    position: absolute;
+    margin-top: 56%;
+    margin-left: 12%;
+    font-size: 9px;
+    color: rgb(224, 214, 214);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.login{
+    position: absolute;
+background-color: rgb(203, 18, 18);
+width: 88%;
+margin-top: 73%;
+padding: 5px;
+margin-left: 4%;
+border-radius: 5px;
+border: 1px rgb(218, 213, 213) solid;
+color: rgb(240, 237, 237);
+font-size: 10px;
+}
+.two{
+    position: absolute;
+    margin-top: 90%;
+    text-decoration: none;
+    color: white;
+    margin-left: 12%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+.self{
+    position: absolute;
+background-color: rgb(43, 9, 9);
+width: 88%;
+margin-top: 98%;
+padding: 5px;
+margin-left: 4%;
+border: 1px rgb(43, 9, 9) solid;
+color: rgb(240, 237, 237);
+font-size: 9px;
+}
+.three{
+    position: absolute;
+    color: red;
+    margin-top: 11%;
+    margin-left: 15%;
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.four{
+    position: absolute;
+    margin-top: 15%;
+    margin-left: 15%;
+    font-size: 13px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
